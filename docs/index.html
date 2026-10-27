@@ -1,621 +1,392 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <title>Evona Games</title>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Evona Games</title>
     <meta
       name="description"
-      content="Evona Games is an independent game development team founded in 2018. Our mission is to provide players worldwide with fun and high-quality games. Focusing on the fusion of passion and creativity, we aim to develop unique games." />
+      content="Evona Games is a small independent game studio from Ankara, Türkiye, founded in 2020. Eerie stories, party games and game jam experiments, made with a lot of passion." />
+    <meta name="theme-color" content="#1E1F21" />
+    <link rel="canonical" href="https://evonagames.com/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Evona Games" />
+    <meta property="og:title" content="Evona Games" />
+    <meta
+      property="og:description"
+      content="A small independent game studio from Ankara, Türkiye. Unheil is coming to Steam." />
+    <meta property="og:url" content="https://evonagames.com/" />
 
     <link rel="icon" type="image/png" href="images/icons/Evonafavico.png" />
 
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      type="text/css"
-      href="vendor/bootstrap/css/bootstrap.min.css" />
+      href="https://fonts.googleapis.com/css2?family=Courgette&family=Poppins:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="css/site.css" />
+    <script src="js/site.js" defer></script>
 
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="fonts/font-awesome-4.7.0/css/font-awesome.min.css" />
-
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="fonts/themify/themify-icons.css" />
-
-    <link rel="stylesheet" type="text/css" href="vendor/animate/animate.css" />
-
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="vendor/css-hamburgers/hamburgers.min.css" />
-
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="vendor/animsition/css/animsition.min.css" />
-
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="vendor/select2/select2.min.css" />
-
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="vendor/daterangepicker/daterangepicker.css" />
-
-    <link rel="stylesheet" type="text/css" href="vendor/slick/slick.css" />
-
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="vendor/lightbox2/css/lightbox.min.css" />
-
-    <link rel="stylesheet" type="text/css" href="css/util.css" />
-    <link rel="stylesheet" type="text/css" href="css/main.css" />
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-FHQVJ862YT"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-FHQVJ862YT");
+    </script>
   </head>
 
-  <script
-    async
-    src="https://www.googletagmanager.com/gtag/js?id=G-FHQVJ862YT"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() {
-      dataLayer.push(arguments);
-    }
-    gtag("js", new Date());
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 11v6"></path><path d="M8 7.5v.01"></path><path d="M12 17v-6"></path><path d="M12 13.5a2.5 2.5 0 0 1 5 0V17"></path></symbol>
+      <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"></rect><path d="M10 9.5l5 2.5-5 2.5z"></path></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><path d="M17.5 6.5v.01"></path></symbol>
+    </svg>
 
-    gtag("config", "G-FHQVJ862YT");
-  </script>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-  <body class="animsition">
-    <header>
-      <div class="wrap-menu-header gradient1 trans-0-4">
-        <div class="container h-full">
-          <div class="wrap_header trans-0-3">
-            <div class="logo">
-              <a href="https://evonagames.com">
-                <img
-                  src="images/icons/Evonaico.png"
-                  alt="IMG-LOGO"
-                  data-logofixed="images/icons/logo2.png" />
-              </a>
-            </div>
+    <header class="topbar" id="topbar">
+      <div class="topbar-inner">
+        <a class="logo" href="#top" aria-label="Evona Games home">
+          <img class="logo-light" src="images/icons/Evonaico.png" alt="" width="72" height="40" />
+          <img class="logo-dark" src="images/icons/logo2.png" alt="" width="72" height="40" />
+        </a>
 
-            <div class="wrap_menu p-l-45 p-l-0-xl">
-              <nav class="menu">
-                <ul class="main_menu">
-                  <li>
-                    <a href="#home">Home</a>
-                  </li>
+        <nav class="nav" aria-label="Main">
+          <a href="#top">Home</a>
+          <a href="#games">Games</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
 
-                  <li>
-                    <a href="#about">About</a>
-                  </li>
-
-                  <li>
-                    <a href="#games">Games</a>
-                  </li>
-
-                  <li>
-                    <a href="https://evonagames.com/contact">Contact</a>
-                  </li>
-                </ul>
-              </nav>
-            </div>
-
-            <div class="social flex-w flex-l-m p-r-20">
-              <a href="https://www.linkedin.com/company/evonagames/"
-                ><i class="fa fa-linkedin" aria-hidden="true"></i
-              ></a>
-              <a href="https://www.youtube.com/@EvonaGames"
-                ><i class="fa fa-youtube m-l-21" aria-hidden="true"></i
-              ></a>
-              <a href="https://www.instagram.com/evonagames/"
-                ><i class="fa fa-instagram m-l-21" aria-hidden="true"></i
-              ></a>
-
-              <button class="btn-show-sidebar m-l-33 trans-0-4"></button>
-            </div>
+        <div class="topbar-right">
+          <div class="social">
+            <a href="https://www.linkedin.com/company/evonagames/" aria-label="LinkedIn">
+              <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-linkedin"></use></svg>
+            </a>
+            <a href="https://www.youtube.com/@EvonaGames" aria-label="YouTube">
+              <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-youtube"></use></svg>
+            </a>
+            <a href="https://www.instagram.com/evonagames/" aria-label="Instagram">
+              <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-instagram"></use></svg>
+            </a>
           </div>
+          <button class="burger" type="button" aria-label="Open menu" aria-controls="drawer" aria-expanded="false">
+            <span aria-hidden="true"></span>
+          </button>
         </div>
       </div>
     </header>
 
-    <aside class="sidebar trans-0-4">
-      <button class="btn-hide-sidebar ti-close color0-hov trans-0-4"></button>
-
-      <ul class="menu-sidebar p-t-95 p-b-70">
-        <li class="t-center m-b-13">
-          <a href="#home" class="txt19">Home</a>
-        </li>
-
-        <li class="t-center m-b-13">
-          <a href="#about" class="txt19">About</a>
-        </li>
-
-        <li class="t-center m-b-13">
-          <a href="#games" class="txt19">Games</a>
-        </li>
-
-        <li class="t-center m-b-33">
-          <a href="contact.html" class="txt19">Contact</a>
-        </li>
-      </ul>
+    <div class="drawer-overlay" aria-hidden="true"></div>
+    <aside class="drawer" id="drawer" aria-label="Menu" inert>
+      <button class="drawer-close" type="button" aria-label="Close menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+      <nav class="drawer-nav" aria-label="Mobile">
+        <a href="#top">Home</a>
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="drawer-social">
+        <a href="https://www.linkedin.com/company/evonagames/" aria-label="LinkedIn">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-linkedin"></use></svg>
+        </a>
+        <a href="https://www.youtube.com/@EvonaGames" aria-label="YouTube">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-youtube"></use></svg>
+        </a>
+        <a href="https://www.instagram.com/evonagames/" aria-label="Instagram">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-instagram"></use></svg>
+        </a>
+      </div>
     </aside>
 
-    <section id="home" class="section-slide">
-      <div class="wrap-slick1">
-        <div class="slick1">
-          <div
-            class="item-slick1 item1-slick1"
-            style="background-image: url(images/slide1-01.jpg)">
-            <div
-              class="wrap-content-slide1 sizefull flex-col-c-m p-l-15 p-r-15 p-t-150 p-b-170">
-              <span
-                class="caption1-slide1 txt1 t-center animated visible-false m-b-15"
-                data-appear="fadeInDown">
-                Welcome to
-              </span>
-
-              <h2
-                class="caption2-slide1 tit1 t-center animated visible-false m-b-37"
-                data-appear="fadeInUp">
-                Evona Games
-              </h2>
-
-              <div
-                class="wrap-btn-slide1 animated visible-false"
-                data-appear="zoomIn">
-                <a href="#games" class="btn1 flex-c-m size1 txt3 trans-0-4">
-                  Look Games
-                </a>
-              </div>
-            </div>
-          </div>
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-body">
+          <p class="hero-kicker">Welcome to</p>
+          <h1 id="hero-title">Evona Games</h1>
+          <a class="btn btn-light" href="#games">Our Games</a>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="about" class="section-welcome bg1-pattern p-t-120 p-b-105">
-      <div class="container">
-        <div class="col-md p-t-45 p-b-30">
-          <div class="wrap-text-welcome t-center">
-            <span class="tit2 t-center"> Indie Game Studio </span>
-
-            <h3 class="tit3 t-center m-b-35 m-t-5">About Us</h3>
-
-            <p class="t-center m-b-22 size3 m-l-r-auto">
-              Evona Games is an independent game development team founded in
-              2020. Our mission is to provide players worldwide with fun and
-              high-quality games. Focusing on the fusion of passion and
-              creativity, we aim to develop unique games.
+      <section class="unheil" id="unheil" aria-labelledby="unheil-title">
+        <div class="unheil-inner">
+          <div class="u-text" data-reveal>
+            <p class="kicker">Coming soon</p>
+            <h2 id="unheil-title">Unheil</h2>
+            <p class="u-desc">
+              Our biggest project yet. A first-person psychological horror:
+              uncover the secrets of a cursed mansion, in a village that never
+              lets its visitors leave.
+            </p>
+            <p class="u-meta">Windows · 21 languages · Multiple endings</p>
+            <div class="u-actions">
+              <a class="btn btn-light" href="https://store.steampowered.com/app/2769160/Unheil/">Wishlist on Steam</a>
+              <a class="btn btn-outline" href="https://www.youtube.com/@EvonaGames">Follow on YouTube</a>
+            </div>
+            <p class="hand-note">
+              <svg width="46" height="34" viewBox="0 0 46 34" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M43 29c-11 2.5-26-1-33-13.5C8.6 13 8 10.2 7.6 7"></path><path d="M2.6 12.4 7.4 5.6l6.2 5.2"></path></svg>
+              <span>a wishlist helps us a lot!</span>
             </p>
           </div>
+          <div class="u-portrait" data-reveal style="--d: 0.15s">
+            <picture>
+              <source
+                media="(max-width: 767px)"
+                srcset="images/site/unheil-portrait-mobile.png"
+                width="576"
+                height="624" />
+              <img
+                src="images/site/unheil-portrait.png"
+                alt="Unheil key art: a woman with a dark bob haircut, lit in red"
+                width="576"
+                height="688"
+                loading="lazy"
+                decoding="async" />
+            </picture>
+          </div>
         </div>
+      </section>
+
+      <section class="upcoming" id="upcoming" aria-labelledby="upcoming-title">
+        <div class="upcoming-inner">
+          <div class="section-head" data-reveal>
+            <p class="kicker">Upcoming</p>
+            <h2 class="title" id="upcoming-title">Projects</h2>
+            <p class="intro">Everything we’re working on at the moment. Yes, all at the same time.</p>
+          </div>
+
+          <p class="row-note" data-reveal>on our desks right now</p>
+          <ul class="dev-grid">
+            <li class="project" data-reveal="zoom">
+              <div class="print" style="--tilt: -1.2deg">
+                <img
+                  src="images/site/mayday.jpg"
+                  alt="Mayday! key art: a burning plane, a sleeping pilot, a panicking pilot and a bird crashing through the windshield"
+                  width="920"
+                  height="430"
+                  loading="lazy"
+                  decoding="async" />
+              </div>
+              <h3>Mayday!</h3>
+              <p>
+                A plane on fire, a pilot fast asleep and a bird through the
+                windshield. Someone still has to land this thing.
+              </p>
+            </li>
+            <li class="project" data-reveal="zoom" style="--d: 0.12s">
+              <div class="print" style="--tilt: 1deg">
+                <img
+                  src="images/site/capital-empire.jpg"
+                  alt="Capital Empire key art: a host in a waistcoat presenting a city board game with dice, cards and money"
+                  width="920"
+                  height="430"
+                  loading="lazy"
+                  decoding="async" />
+              </div>
+              <h3>Capital Empire</h3>
+              <p>Roll the dice, buy up the city and grow your empire one street at a time.</p>
+            </li>
+          </ul>
+
+          <ul class="idea-grid">
+            <li class="project" data-reveal="zoom">
+              <div class="print" style="--tilt: -1.6deg">
+                <img
+                  src="images/site/the-fall-of-dreams.jpg"
+                  alt="The Fall of Dreams title art: autumn trees around a cloud"
+                  width="720"
+                  height="480"
+                  loading="lazy"
+                  decoding="async" />
+              </div>
+              <h3>The Fall of Dreams</h3>
+              <p class="sub">a short visual novel</p>
+              <p class="desc">
+                A sleep-deprived kid wanders through a strange dream world, where
+                your choices decide where reality ends.
+              </p>
+            </li>
+            <li class="project" data-reveal="zoom" style="--d: 0.1s">
+              <div class="print" style="--tilt: 1.2deg">
+                <img
+                  src="images/site/devon.jpg"
+                  alt="Devon title art: the word Devon with a small crown"
+                  width="720"
+                  height="480"
+                  loading="lazy"
+                  decoding="async" />
+              </div>
+              <h3>Devon</h3>
+              <p class="sub">a kingdom strategy game for mobile</p>
+              <p class="desc">
+                Keep your kingdom alive one decision at a time: diplomacy, war,
+                trade and everything in between.
+              </p>
+            </li>
+            <li class="project" data-reveal="zoom" style="--d: 0.2s">
+              <div class="print" style="--tilt: -0.8deg">
+                <img
+                  src="images/site/project-lawyer.jpg"
+                  alt="Project Lawyer title art in lime green on navy"
+                  width="720"
+                  height="480"
+                  loading="lazy"
+                  decoding="async" />
+              </div>
+              <h3>Project Lawyer</h3>
+              <p class="sub">a courtroom sim</p>
+              <p class="desc">
+                Collect evidence, keep your clients happy and win tough cases
+                without losing your ethics.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="games dots-light" id="games" aria-labelledby="games-title">
+        <div class="section-head" data-reveal>
+          <p class="kicker">Discover</p>
+          <h2 class="title" id="games-title">Our Games</h2>
+          <p class="intro">
+            Small games we’ve made so far. Some of them in
+            <span class="squiggle">a single weekend<svg viewBox="0 0 100 10" preserveAspectRatio="none" fill="none" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M1 6 Q7 1 13 6 T25 6 T37 6 T49 6 T61 6 T73 6 T85 6 T99 5"></path></svg></span>.
+          </p>
+        </div>
+
+        <ul class="games-grid">
+          <li data-reveal>
+            <a class="card" href="https://play.google.com/store/apps/details?id=com.EvonaGames.DC">
+              <span class="card-media"><img src="images/tord.png" alt="" width="315" height="250" loading="lazy" decoding="async" /></span>
+              <span class="card-title">Truth or Dare</span>
+              <span class="card-meta">Party game · Google Play</span>
+            </a>
+          </li>
+          <li data-reveal style="--d: 0.08s">
+            <a class="card" href="https://evonagames.itch.io/vindex">
+              <span class="card-media"><img class="pixel" src="images/site/vindex.png" alt="" width="315" height="250" loading="lazy" decoding="async" /></span>
+              <span class="card-title">Vindex</span>
+              <span class="card-meta">Platformer · Boğaziçi Game Jam ’23</span>
+            </a>
+          </li>
+          <li data-reveal style="--d: 0.16s">
+            <a class="card" href="https://evonagames.itch.io/circulus">
+              <span class="card-media">
+                <picture>
+                  <source media="(prefers-reduced-motion: reduce)" srcset="images/site/circulus-still.jpg" />
+                  <img src="images/site/circulus.webp" alt="" width="315" height="250" loading="lazy" decoding="async" />
+                </picture>
+              </span>
+              <span class="card-title">Circulus</span>
+              <span class="card-meta">Psychological horror · Mağara Jam #5</span>
+            </a>
+          </li>
+          <li data-reveal>
+            <a class="card" href="https://evonagames.itch.io/pretium">
+              <span class="card-media">
+                <picture>
+                  <source media="(prefers-reduced-motion: reduce)" srcset="images/site/pretium-still.png" />
+                  <img class="pixel" src="images/site/pretium.gif" alt="" width="315" height="250" loading="lazy" decoding="async" />
+                </picture>
+              </span>
+              <span class="card-title">Pretium</span>
+              <span class="card-meta">Adventure · Mağara Jam #4</span>
+            </a>
+          </li>
+          <li data-reveal style="--d: 0.08s">
+            <a class="card" href="https://evonagames.itch.io/garth">
+              <span class="card-media"><img class="pixel" src="images/site/garth.png" alt="" width="315" height="250" loading="lazy" decoding="async" /></span>
+              <span class="card-title">Garth</span>
+              <span class="card-meta">Adventure · Mağara Jam #3</span>
+            </a>
+          </li>
+          <li data-reveal style="--d: 0.16s">
+            <a class="more-tile" href="https://evonagames.itch.io/">
+              <span class="more-script">More to play</span>
+              <span class="more-link">
+                Visit itch.io
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <div class="band dots-light" aria-hidden="true">
+        <img src="images/site/unheil-band.png" alt="" width="1840" height="480" loading="lazy" decoding="async" />
       </div>
-    </section>
 
-    <section class="section-intro">
-      <div
-        class="header-intro parallax100 t-center p-t-135 p-b-158"
-        style="background-image: url(images/bg-intro-01.jpg)">
-        <span class="tit2 p-l-15 p-r-15"> Discover </span>
-
-        <h3 class="tit4 t-center p-l-15 p-r-15 p-t-3">Evona Games</h3>
-      </div>
-    </section>
-
-    <section id="games" class="section-ourmenu bg2-pattern p-t-115 p-b-120">
-      <div class="container">
-        <div class="title-section-ourmenu t-center m-b-22">
-          <h3 class="tit5 t-center m-t-2">Our Games</h3>
+      <section class="about dots-light" id="about" aria-labelledby="about-title">
+        <div data-reveal>
+          <p class="kicker">Indie Game Studio</p>
+          <h2 class="title" id="about-title">About Us</h2>
+          <p class="about-text">
+            We’re Evona Games, a small independent team from Ankara, Türkiye.
+            Since 2020 we’ve been making the kind of games we love to play
+            ourselves: eerie stories, party games and quick game jam experiments.
+            Fun comes first, and every project is made with a lot of passion.
+          </p>
+          <p class="about-facts">Founded 2020 · Ankara, Türkiye · Steam, Google Play &amp; itch.io</p>
         </div>
+      </section>
 
-        <div class="row">
-          <div class="col-md-12">
-            <div class="row">
-              <div class="col-md-4">
-                <div
-                  class="item-ourmenu bo-rad-10 hov-img-zoom pos-relative m-t-30">
-                  <img src="images/UnheilLogo.png" alt="IMG-MENU" />
+      <section class="contact dots-dark" id="contact" aria-labelledby="contact-title">
+        <div data-reveal>
+          <div class="say-hi">
+            <h2 id="contact-title">say hi</h2>
+            <svg width="46" height="42" viewBox="0 0 46 42" fill="none" stroke="#D2D2D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8c13-6 30-4 36 9 1.6 3.6 1.8 8 1 13"></path><path d="M33.6 26.4 40.4 33l5-7.4"></path></svg>
+          </div>
+          <p class="mail"><a href="mailto:info@evonagames.com">info@evonagames.com</a></p>
+          <p class="contact-note">Questions, press, collaborations, or just a hello.</p>
+          <nav class="social-links" aria-label="Social">
+            <a href="https://www.linkedin.com/company/evonagames/">LinkedIn</a>
+            <a href="https://www.youtube.com/@EvonaGames">YouTube</a>
+            <a href="https://www.instagram.com/evonagames/">Instagram</a>
+            <a href="https://evonagames.itch.io/">itch.io</a>
+            <a href="https://store.steampowered.com/app/2769160/Unheil/">Steam</a>
+          </nav>
+          <p class="place">Ankara, Türkiye</p>
+        </div>
+      </section>
+    </main>
 
-                  <a
-                    href="https://store.steampowered.com/app/2769160/Unheil/"
-                    target="_blank"
-                    class="flex-c-m txt5 ab-c-m w-100 h-100">
-                  </a>
-                </div>
-              </div>
-
-              <div class="col-md-4">
-                <div
-                  class="item-ourmenu bo-rad-10 hov-img-zoom pos-relative m-t-30">
-                  <img src="images/tord.png" alt="IMG-MENU" />
-
-                  <a
-                    href="https://play.google.com/store/apps/details?id=com.EvonaGames.DC"
-                    target="_blank"
-                    class="flex-c-m txt5 ab-c-m w-100 h-100">
-                  </a>
-                </div>
-              </div>
-
-              <div class="col-md-4">
-                <div
-                  class="item-ourmenu bo-rad-10 hov-img-zoom pos-relative m-t-30">
-                  <img
-                    src="https://img.itch.zone/aW1nLzgyNjU0ODQuZ2lm/original/AdTrla.gif"
-                    alt="IMG-MENU"
-                    style="object-fit: cover" />
-
-                  <a
-                    href="https://kingthesuspect.itch.io/pretium"
-                    target="_blank"
-                    class="flex-c-m txt5 ab-c-m w-100 h-100">
-                  </a>
-                </div>
-              </div>
-
-              <div class="col-md-4">
-                <div
-                  class="item-ourmenu bo-rad-10 hov-img-zoom pos-relative m-t-30">
-                  <img
-                    src="https://img.itch.zone/aW1nLzEwMDczODA1LmdpZg==/original/uvCSmB.gif"
-                    alt="IMG-MENU"
-                    style="object-fit: cover" />
-
-                  <a
-                    href="https://kingthesuspect.itch.io/circulus"
-                    target="_blank"
-                    class="flex-c-m txt5 ab-c-m w-100 h-100">
-                  </a>
-                </div>
-              </div>
-
-              <div class="col-md-4">
-                <div
-                  class="item-ourmenu bo-rad-10 hov-img-zoom pos-relative m-t-30">
-                  <img
-                    src="https://img.itch.zone/aW1nLzY0OTgxNDYucG5n/315x250%23c/sj68oc.png"
-                    alt="IMG-MENU"
-                    style="object-fit: cover" />
-
-                  <a
-                    href="https://kingthesuspect.itch.io/garth"
-                    target="_blank"
-                    class="flex-c-m txt5 ab-c-m w-100 h-100">
-                  </a>
-                </div>
-              </div>
-
-              <div class="col-md-4">
-                <div
-                  class="item-ourmenu bo-rad-10 hov-img-zoom pos-relative m-t-30">
-                  <img
-                    src="https://img.itch.zone/aW1nLzEyMzc3NDYyLnBuZw==/315x250%23c/4cN%2FWL.png"
-                    alt="IMG-MENU"
-                    style="object-fit: cover" />
-
-                  <a
-                    href="https://kingthesuspect.itch.io/vindex"
-                    target="_blank"
-                    class="flex-c-m txt5 ab-c-m w-100 h-100">
-                  </a>
-                </div>
-              </div>
-            </div>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="images/icons/Evonaico.png" alt="Evona Games" width="32" height="18" loading="lazy" />
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/company/evonagames/" aria-label="LinkedIn">
+              <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-linkedin"></use></svg>
+            </a>
+            <a href="https://www.youtube.com/@EvonaGames" aria-label="YouTube">
+              <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-youtube"></use></svg>
+            </a>
+            <a href="https://www.instagram.com/evonagames/" aria-label="Instagram">
+              <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-instagram"></use></svg>
+            </a>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section class="section-event">
-      <div class="wrap-slick2">
-        <div class="slick2">
-          <div
-            class="item-slick2 item1-slick2"
-            style="background-image: url(images/bg-event-01.jpg)">
-            <div class="wrap-content-slide2 p-t-115 p-b-208">
-              <div class="container">
-                <div class="title-event t-center m-b-52">
-                  <span class="tit2 p-l-15 p-r-15"> Upcoming </span>
-
-                  <h3 class="tit6 t-center p-l-15 p-r-15 p-t-3">Projects</h3>
-                </div>
-
-                <div
-                  class="blo2 flex-w flex-str flex-col-c-m-lg animated visible-false"
-                  data-appear="zoomIn">
-                  <img
-                    class="wrap-pic-blo2 bg1-blo2"
-                    src="images/UnheilLogo.png"
-                    alt="" />
-
-                  <div
-                    class="wrap-text-blo2 flex-col-c-m p-l-40 p-r-40 p-t-45 p-b-30">
-                    <h4 class="tit7 t-center m-b-10">Unheil</h4>
-
-                    <p class="t-center">
-                      Step by step, are you ready to get lost in a world where
-                      your breath echoes, where reality intertwines with the
-                      nightmare at every moment? Unheil invites you into a
-                      profound atmosphere of fear.
-                    </p>
-
-                    <a href="#" class="txt4 m-t-40">
-                      View Details
-                      <i
-                        class="fa fa-long-arrow-right m-l-10"
-                        aria-hidden="true"></i>
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div
-            class="item-slick2 item1-slick2"
-            style="background-image: url(images/bg-event-01.jpg)">
-            <div class="wrap-content-slide2 p-t-115 p-b-208">
-              <div class="container">
-                <div class="title-event t-center m-b-52">
-                  <span class="tit2 p-l-15 p-r-15"> Upcoming </span>
-
-                  <h3 class="tit6 t-center p-l-15 p-r-15 p-t-3">Projects</h3>
-                </div>
-
-                <div
-                  class="blo2 flex-w flex-str flex-col-c-m-lg animated visible-false"
-                  data-appear="zoomIn">
-                  <img
-                    class="wrap-pic-blo2 bg1-blo2"
-                    src="images/TheFallOfDreams.png"
-                    alt="" />
-
-                  <div
-                    class="wrap-text-blo2 flex-col-c-m p-l-40 p-r-40 p-t-45 p-b-30">
-                    <h4 class="tit7 t-center m-b-10">The Fall Of Dreams</h4>
-
-                    <p class="t-center">
-                      Explore a mysterious dream world as a sleep-deprived
-                      youth. Navigate through encounters, make choices that
-                      shape your destiny, and experience a visual novel filled
-                      with love, friendship, and secrets. Your decisions lead to
-                      different outcomes, blurring the lines between reality and
-                      dreams in this short and captivating adventure.
-                    </p>
-
-                    <a href="#" class="txt4 m-t-40">
-                      View Details
-                      <i
-                        class="fa fa-long-arrow-right m-l-10"
-                        aria-hidden="true"></i>
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div
-            class="item-slick2 item1-slick2"
-            style="background-image: url(images/bg-event-01.jpg)">
-            <div class="wrap-content-slide2 p-t-115 p-b-208">
-              <div class="container">
-                <div class="title-event t-center m-b-52">
-                  <span class="tit2 p-l-15 p-r-15"> Upcoming </span>
-
-                  <h3 class="tit6 t-center p-l-15 p-r-15 p-t-3">Projects</h3>
-                </div>
-
-                <div
-                  class="blo2 flex-w flex-str flex-col-c-m-lg animated visible-false"
-                  data-appear="zoomIn">
-                  <img
-                    class="wrap-pic-blo2 bg1-blo2"
-                    src="images/Devon.jpg"
-                    alt="" />
-
-                  <div
-                    class="wrap-text-blo2 flex-col-c-m p-l-40 p-r-40 p-t-45 p-b-30">
-                    <h4 class="tit7 t-center m-b-10">Devon</h4>
-
-                    <p class="t-center">
-                      Devon is an immersive mobile strategy game where you
-                      strive to sustain your kingdom by making critical
-                      decisions. Each choice you make influences the destiny of
-                      your realm, requiring a balanced approach. Manage
-                      diplomacy, engage in warfare, conduct trade, and balance
-                      various factors to develop your kingdom and maintain your
-                      rule.
-                    </p>
-
-                    <a href="#" class="txt4 m-t-40">
-                      View Details
-                      <i
-                        class="fa fa-long-arrow-right m-l-10"
-                        aria-hidden="true"></i>
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div
-            class="item-slick2 item1-slick2"
-            style="background-image: url(images/bg-event-01.jpg)">
-            <div class="wrap-content-slide2 p-t-115 p-b-208">
-              <div class="container">
-                <div class="title-event t-center m-b-52">
-                  <span class="tit2 p-l-15 p-r-15"> Upcoming </span>
-
-                  <h3 class="tit6 t-center p-l-15 p-r-15 p-t-3">Projects</h3>
-                </div>
-
-                <div
-                  class="blo2 flex-w flex-str flex-col-c-m-lg animated visible-false"
-                  data-appear="zoomIn">
-                  <img
-                    class="wrap-pic-blo2 bg1-blo2"
-                    src="images/ProjectLawyer.jpg"
-                    alt="" />
-
-                  <div
-                    class="wrap-text-blo2 flex-col-c-m p-l-40 p-r-40 p-t-45 p-b-30">
-                    <h4 class="tit7 t-center m-b-10">Project Lawyer</h4>
-
-                    <p class="t-center">
-                      Gather evidence, meet clients' demands, showcase your
-                      expertise in court! Pursue justice while adhering to
-                      ethical values and make a name for yourself in the legal
-                      world. Achieve success even in the toughest cases by
-                      utilizing strategic and communication skills.
-                    </p>
-
-                    <a href="#" class="txt4 m-t-40">
-                      View Details
-                      <i
-                        class="fa fa-long-arrow-right m-l-10"
-                        aria-hidden="true"></i>
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="wrap-slick2-dots"></div>
-      </div>
-    </section>
-
-    <div class="section-signup bg1-pattern p-t-85 p-b-85">
-      <form class="flex-c-m flex-w flex-col-c-m-lg p-l-5 p-r-5">
-        <span class="txt5 m-10"> Specials Sign up </span>
-
-        <div
-          class="wrap-input-signup size17 bo2 bo-rad-10 bgwhite pos-relative txt10 m-10">
-          <input
-            class="bo-rad-10 sizefull txt10 p-l-20"
-            type="text"
-            name="email-address"
-            placeholder="Email Adrress" />
-          <i class="fa fa-envelope ab-r-m m-r-18" aria-hidden="true"></i>
-        </div>
-
-        <button type="submit" class="btn3 flex-c-m size18 txt11 trans-0-4 m-10">
-          Sign-up
-        </button>
-      </form>
-    </div>
-
-    <footer>
-      <div class="end-footer bg2">
-        <div class="container">
-          <div class="flex-sb-m flex-w p-t-22 p-b-22">
-            <div class="p-t-5 p-b-5">
-              <a href="https://www.linkedin.com/company/evonagames/"
-                ><i class="fa fa-linkedin" aria-hidden="true"></i
-              ></a>
-              <a href="https://www.youtube.com/@EvonaGames"
-                ><i class="fa fa-youtube m-l-21" aria-hidden="true"></i
-              ></a>
-              <a href="https://www.instagram.com/evonagames/"
-                ><i class="fa fa-instagram m-l-21" aria-hidden="true"></i
-              ></a>
-            </div>
-
-            <div class="txt17 p-r-20 p-t-5 p-b-5">
-              Copyright &copy; 2026 Evona Games. All rights reserved.
-            </div>
-          </div>
+        <div class="footer-links">
+          <a href="gizlilik.html">Privacy Policy</a>
+          <span>Copyright © 2026 Evona Games. All rights reserved.</span>
         </div>
       </div>
     </footer>
 
-    <div class="btn-back-to-top bg0-hov" id="myBtn">
-      <span class="symbol-btn-back-to-top">
-        <i class="fa fa-angle-double-up" aria-hidden="true"></i>
-      </span>
-    </div>
-
-    <div id="dropDownSelect1"></div>
-
-    <div
-      class="modal fade"
-      id="modal-video-01"
-      tabindex="-1"
-      role="dialog"
-      aria-hidden="true">
-      <div class="modal-dialog" role="document" data-dismiss="modal">
-        <div
-          class="close-mo-video-01 trans-0-4"
-          data-dismiss="modal"
-          aria-label="Close">
-          &times;
-        </div>
-
-        <div class="wrap-video-mo-01">
-          <div class="w-full wrap-pic-w op-0-0">
-            <img src="images/icons/video-16-9.jpg" alt="IMG" />
-          </div>
-          <div class="video-mo-01">
-            <iframe
-              src="https://www.youtube.com/embed/5k1hSu2gdKE?rel=0&amp;showinfo=0"
-              allowfullscreen></iframe>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <script
-      type="text/javascript"
-      src="vendor/jquery/jquery-3.2.1.min.js"></script>
-
-    <script
-      type="text/javascript"
-      src="vendor/animsition/js/animsition.min.js"></script>
-
-    <script type="text/javascript" src="vendor/bootstrap/js/popper.js"></script>
-    <script
-      type="text/javascript"
-      src="vendor/bootstrap/js/bootstrap.min.js"></script>
-
-    <script type="text/javascript" src="vendor/select2/select2.min.js"></script>
-
-    <script
-      type="text/javascript"
-      src="vendor/daterangepicker/moment.min.js"></script>
-    <script
-      type="text/javascript"
-      src="vendor/daterangepicker/daterangepicker.js"></script>
-
-    <script type="text/javascript" src="vendor/slick/slick.min.js"></script>
-    <script type="text/javascript" src="js/slick-custom.js"></script>
-
-    <script
-      type="text/javascript"
-      src="vendor/parallax100/parallax100.js"></script>
-    <script type="text/javascript">
-      $(".parallax100").parallax100();
-    </script>
-
-    <script
-      type="text/javascript"
-      src="vendor/countdowntime/countdowntime.js"></script>
-
-    <script
-      type="text/javascript"
-      src="vendor/lightbox2/js/lightbox.min.js"></script>
-
-    <script src="js/scroll.js"></script>
-
-    <script src="js/main.js"></script>
+    <a class="to-top" href="#top" aria-label="Back to top">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 13l5-5 5 5"></path><path d="M7 19l5-5 5 5"></path></svg>
+    </a>
   </body>
 </html>
